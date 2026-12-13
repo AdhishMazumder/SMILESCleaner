@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "SMILESCleaner"
+abstract: "A lightweight Python/RDKit toolkit for SMILES validation, molecular standardisation, duplicate detection, and chemical dataset quality control."
+authors:
+  - family-names: "Mazumder"
+    given-names: "Adhish"
+version: 0.1.0
+date-released: 2026-12-13
+type: software
+license: MIT
+repository-code: "https://github.com/AdhishMazumder/SMILESCleaner"
