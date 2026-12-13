@@ -1,0 +1,39 @@
+name: Notebook validation
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate-notebook:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install notebook validation tools
+        run: python -m pip install nbformat
+      - name: Validate notebook structure and code syntax
+        run: |
+          python - <<'PY'
+          import ast
+          import nbformat
+
+          path = "SMILESCleaner_Colab.ipynb"
+          notebook = nbformat.read(path, as_version=4)
+          nbformat.validate(notebook)
+
+          for index, cell in enumerate(notebook.cells):
+              if cell.cell_type != "code":
+                  continue
+              source = "\n".join(
+                  line for line in cell.source.splitlines()
+                  if not line.lstrip().startswith("%")
+              )
+              ast.parse(source, filename=f"cell-{index}")
+
+          print("Notebook structure and code-cell syntax are valid.")
+          PY
