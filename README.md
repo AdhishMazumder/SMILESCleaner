@@ -9,7 +9,6 @@ SMILESCleaner provides a reproducible Google Colab/Jupyter workflow for processi
 [![RDKit](https://img.shields.io/badge/Cheminformatics-RDKit-2B7A78)](https://www.rdkit.org/)
 [![Analysis](https://img.shields.io/badge/Analysis-SMILES%20%7C%20Molecules-168B83)](#features)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Notebook validation](https://github.com/AdhishMazumder/SMILESCleaner/actions/workflows/notebook-check.yml/badge.svg)](https://github.com/AdhishMazumder/SMILESCleaner/actions/workflows/notebook-check.yml)
 
 ## Overview
 
