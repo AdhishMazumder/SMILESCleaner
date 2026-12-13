@@ -134,9 +134,9 @@ If you use SMILESCleaner in academic work, cite the repository using the metadat
 
 **Adhish Mazumder**
 
-- GitHub: https://github.com/AdhishMazumder
-- Google Scholar: https://scholar.google.com/citations?user=gkdwT58AAAAJ&hl=en
-- ResearchGate: https://www.researchgate.net/profile/Adhish-Mazumder-2
+- GitHub: [@AdhishMazumder](https://github.com/AdhishMazumder)
+- Google Scholar: [Profile](https://scholar.google.com/citations?user=gkdwT58AAAAJ&hl=en)
+- ResearchGate: [Profile](https://www.researchgate.net/profile/Adhish-Mazumder-2)
 
 ## License
 
