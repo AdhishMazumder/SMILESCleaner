@@ -116,7 +116,6 @@ If you use SMILESCleaner in academic work, cite the repository using the metadat
 - GitHub: https://github.com/AdhishMazumder
 - Google Scholar: https://scholar.google.com/citations?user=gkdwT58AAAAJ&hl=en
 - ResearchGate: https://www.researchgate.net/profile/Adhish-Mazumder-2
-- Email: adhish.mazumder@gmail.com
 
 ## License
 
