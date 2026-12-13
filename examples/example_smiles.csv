@@ -1,0 +1,9 @@
+compound_id,smiles
+CMPD_001,CCO
+CMPD_002,CC(=O)O
+CMPD_003,c1ccccc1
+CMPD_004,CCO
+CMPD_005,CCN(CC)CC
+CMPD_006,CC(=O)Oc1ccccc1C(=O)O
+CMPD_007,not_a_smiles
+CMPD_008,Cl.CCO
